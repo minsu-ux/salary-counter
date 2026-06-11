@@ -6,7 +6,6 @@ interface Props {
 
 export function CoinParticles({ trigger }: Props) {
   const containerRef = useRef<HTMLDivElement>(null)
-  const counterRef = useRef(0)
 
   useEffect(() => {
     if (!containerRef.current || trigger === 0) return
